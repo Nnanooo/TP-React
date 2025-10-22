@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "category": "Cementos",
+        "name": "Cementos VIPAL",
+        "description": "Adhesivos de alta calidad diseñados principalmente para la reparación de neumáticos",
+        "price": 12500,
+        "imageUrl": "/images/Cementos.png"
+    },
+    {
+        "id": 2,
+        "category": "Mesas",
+        "name": "MesaTaller",
+        "description": "Mesa de utilidad para talleres, muy util en lo laboral.",
+        "price": 25000,
+        "imageUrl": "/images/MesaTaller.png"
+    },
+    {
+        "id": 3,
+        "category": "Parches",
+        "name": "Parches VIPAL",
+        "description": "Parches para neumáticos de diferentes medidas",
+        "price": 9500,
+        "imageUrl": "/images/Parches.png"
+    },
+    {
+        "id": 4,
+        "category": "Ruedas",
+        "name": "Rueda 195 55 R15",
+        "description": "Neumático 195 55 R15.",
+        "price": 125000,
+        "imageUrl": "/images/Rueda195.png"
+    }
+]
