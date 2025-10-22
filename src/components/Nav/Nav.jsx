@@ -17,7 +17,7 @@ export const Nav = () => {
                 <Link to={"/category/sobre-nosotros"}>Sobre nosotros</Link>
             </li>
             <li>
-                <Link to="/">Carrito</Link>
+                <Link >Carrito</Link>
                 {getTotalItems() > 0 && (
                     <span className="in-cart">{getTotalItems()}</span>
                 )}
